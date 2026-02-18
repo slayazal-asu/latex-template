@@ -22,7 +22,7 @@ To generate the PDF from the LaTeX document, run the following command in your t
 ./build.sh
 ```
 
-This will compile `main.tex` and produce `main.pdf` in the same directory. Make sure to give execute permissions to the script if necessary:
+This will compile `main.tex` and produce `main.pdf` in the same directory. Make sure to give execute permissions to the script if necessary.:
 
 ```bash
 chmod +x build.sh
